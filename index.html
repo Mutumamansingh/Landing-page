@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fixed Nav — Scroll & Hover Styles</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed navigation -->
+  <header>
+    <nav id="main-nav" class="nav" role="navigation" aria-label="Main site navigation">
+      <div class="nav__container">
+        <a href="#" class="brand" aria-label="Homepage">MyBrand</a>
+
+        <button id="nav-toggle" class="nav__toggle" aria-expanded="false" aria-controls="nav-list">
+          <span class="sr-only">Toggle navigation</span>
+          <!-- simple hamburger -->
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <ul id="nav-list" class="nav__list" role="menubar">
+          <li role="none"><a role="menuitem" href="#home" class="nav__link" aria-current="page">Home</a></li>
+          <li role="none"><a role="menuitem" href="#features" class="nav__link">Features</a></li>
+          <li role="none"><a role="menuitem" href="#pricing" class="nav__link">Pricing</a></li>
+          <li role="none"><a role="menuitem" href="#about" class="nav__link">About</a></li>
+          <li role="none"><a role="menuitem" href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Demo page content to allow scrolling -->
+  <main>
+    <section id="home" class="hero">
+      <h1>Welcome — Scroll down to see the nav change</h1>
+      <p>Try hovering menu items and scrolling the page.</p>
+    </section>
+
+    <section id="features" class="content">
+      <h2>Features</h2>
+      <p>Some content…</p>
+      <p>(Repeat text to make the page long enough to scroll.)</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero...</p>
+    </section>
+
+    <section id="pricing" class="content">
+      <h2>Pricing</h2>
+      <p>Pricing details.</p>
+    </section>
+
+    <section id="about" class="content">
+      <h2>About</h2>
+      <p>About us.</p>
+    </section>
+
+    <section id="contact" class="content">
+      <h2>Contact</h2>
+      <p>Contact information.</p>
+    </section>
+
+    <!-- filler to make scroll area larger -->
+    <div style="height:1200px;"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
